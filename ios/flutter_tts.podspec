@@ -10,9 +10,9 @@ A flutter text to speech plugin
                        DESC
   s.homepage         = 'https://github.com/dlutton/flutter_tts'
   s.license          = { :file => '../LICENSE' }
-  s.author           = { 'tundralabs' => 'eyedea32@gmail.com' }
+  s.author           = { 'eyedeadevelopment' => 'eyedea32@gmail.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'flutter_tts/Sources/flutter_tts/**.{h,m,swift}'
   s.public_header_files = 'Classes/**/*.h'
   s.dependency 'Flutter'
   s.ios.deployment_target = '8.0'
