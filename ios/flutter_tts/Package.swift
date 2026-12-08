@@ -18,9 +18,6 @@ let package = Package(
             name: "flutter_tts",
             dependencies: [
                 .product(name: "FlutterFramework", package: "FlutterFramework")
-            ],
-            cSettings: [
-                .headerSearchPath("include/flutter_tts")
             ]
         )
     ]
